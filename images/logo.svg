@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Jammings Restaurant — Fusion. A pinch of passion in every dish.">
+  <defs>
+    <path id="jArcTop" d="M 28 120 A 92 92 0 0 1 212 120"/>
+    <path id="jArcBot" d="M 212 120 A 92 92 0 0 1 28 120"/>
+    <path id="jArcInner" d="M 70 120 A 50 50 0 0 1 170 120"/>
+  </defs>
+
+  <!-- badge body -->
+  <circle cx="120" cy="120" r="118" fill="#0E0B08" stroke="#C9883B" stroke-width="1.5" stroke-opacity="0.55"/>
+  <circle cx="120" cy="120" r="72" fill="none" stroke="#F7F0DE" stroke-width="1.4" stroke-opacity="0.85"/>
+  <circle cx="120" cy="120" r="66" fill="#F6C342"/>
+  <circle cx="120" cy="120" r="58" fill="none" stroke="#0E0B08" stroke-width="1.2" stroke-opacity="0.5"/>
+
+  <!-- outer arched wordmark -->
+  <g fill="#F7F0DE" font-family="'Arial Narrow', 'Helvetica Neue', Arial, sans-serif" font-weight="800">
+    <text font-size="35" letter-spacing="3">
+      <textPath href="#jArcTop" startOffset="50%" text-anchor="middle">JAMMINGS</textPath>
+    </text>
+    <text font-size="30" letter-spacing="4.5">
+      <textPath href="#jArcBot" startOffset="50%" text-anchor="middle">RESTAURANT</textPath>
+    </text>
+  </g>
+
+  <!-- star separators -->
+  <g fill="#F6C342">
+    <circle cx="120" cy="36" r="0"/>
+  </g>
+  <text x="36" y="124" fill="#F6C342" font-size="13" text-anchor="middle">★</text>
+  <text x="204" y="124" fill="#F6C342" font-size="13" text-anchor="middle">★</text>
+
+  <!-- inner arched tagline -->
+  <text fill="#15100A" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="9.3" letter-spacing="0.6">
+    <textPath href="#jArcInner" startOffset="50%" text-anchor="middle">A PINCH OF PASSION IN EVERY DISH</textPath>
+  </text>
+
+  <!-- crossed fork &amp; spoon -->
+  <g transform="translate(120 110)" fill="#15100A">
+    <g transform="rotate(-19)">
+      <rect x="-9.5" y="-36" width="2.4" height="17" rx="1.2"/>
+      <rect x="-4.5" y="-36" width="2.4" height="17" rx="1.2"/>
+      <rect x="0.5" y="-36" width="2.4" height="17" rx="1.2"/>
+      <rect x="5.5" y="-36" width="2.4" height="17" rx="1.2"/>
+      <path d="M -9.5 -22 Q -9.5 -16 -2.5 -14 L -2.5 24 Q -2.5 28 0 28 Q 2.5 28 2.5 24 L 2.5 -14 Q 9.5 -16 9.5 -22 Z"/>
+    </g>
+    <g transform="rotate(19)">
+      <ellipse cx="0" cy="-25" rx="9.5" ry="13.5"/>
+      <rect x="-2.4" y="-14" width="4.8" height="42" rx="2.4"/>
+    </g>
+  </g>
+
+  <!-- FUSION -->
+  <text x="120" y="162" fill="#15100A" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="17" letter-spacing="3.5">FUSION</text>
+</svg>
